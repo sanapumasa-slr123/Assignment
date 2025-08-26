@@ -1,0 +1,15 @@
+<!-- tweets/templates/tweets/create_tweet.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create a New Tweet</title>
+</head>
+<body>
+    <h1>Create a New Tweet</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Post Tweet</button>
+    </form>
+</body>
+</html>
